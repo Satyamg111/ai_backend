@@ -1,4 +1,5 @@
 from app.agents.resume_agent import ResumeAgent
+from app.agents.jd_match_agent import JDMatchAgent
 
 class AgentService:
 
@@ -6,6 +7,7 @@ class AgentService:
 
         self.agents = {
             "resume": ResumeAgent(),
+            "jd_match": JDMatchAgent(),
         }
 
     async def execute(

@@ -12,6 +12,9 @@ from app.api.routes.analytics import (
 from app.api.routes.config import (
     router as config_router
 )
+from app.api.routes.jd_match import (
+    router as jd_match_router
+)
 
 api_router = APIRouter()
 
@@ -49,4 +52,10 @@ api_router.include_router(
     config_router,
     prefix="/config",
     tags=["Config"]
+)
+
+api_router.include_router(
+    jd_match_router,
+    prefix="/jd-match",
+    tags=["JD Match"]
 )
